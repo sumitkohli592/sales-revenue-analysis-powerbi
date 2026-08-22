@@ -1,0 +1,39 @@
+product_id,product_name,category,sub_category,cost_price,unit_price
+PRD-0001,Ergo Mesh Chair,Furniture,Chairs,8708.34,14573.68
+PRD-0002,Executive Recliner,Furniture,Chairs,11474.37,14343.36
+PRD-0003,Study Chair,Furniture,Chairs,2493.97,3302.8
+PRD-0004,Bar Stool,Furniture,Chairs,5607.8,7937.82
+PRD-0005,Conference Table,Furniture,Tables,10291.55,12214.45
+PRD-0006,Study Desk,Furniture,Tables,809.69,1137.41
+PRD-0007,Round Table,Furniture,Tables,10548.31,13456.83
+PRD-0008,Folding Table,Furniture,Tables,9730.12,12832.94
+PRD-0009,3-Shelf Bookcase,Furniture,Bookcases,13325.47,23082.36
+PRD-0010,5-Shelf Bookcase,Furniture,Bookcases,4670.12,6068.8
+PRD-0011,Corner Bookcase,Furniture,Bookcases,6346.17,8290.29
+PRD-0012,Filing Cabinet,Furniture,Storage,10184.04,17179.89
+PRD-0013,Storage Bin,Furniture,Storage,10194.45,17186.09
+PRD-0014,Locker Unit,Furniture,Storage,6135.78,7679.58
+PRD-0015,Ring Binder,Office Supplies,Binders,11147.88,15432.1
+PRD-0016,View Binder,Office Supplies,Binders,10167.68,13481.52
+PRD-0017,Clip Binder,Office Supplies,Binders,1494.08,2682.14
+PRD-0018,A4 Copy Paper,Office Supplies,Paper,2596.16,4653.55
+PRD-0019,Sticky Notes,Office Supplies,Paper,14666.02,24433.32
+PRD-0020,Legal Pad,Office Supplies,Paper,9993.52,15245.86
+PRD-0021,Marker Set,Office Supplies,Art,13031.69,17438.17
+PRD-0022,Sketch Pad,Office Supplies,Art,7174.91,11139.79
+PRD-0023,Highlighters,Office Supplies,Art,6344.5,9059.1
+PRD-0024,Address Labels,Office Supplies,Labels,5155.18,7819.12
+PRD-0025,Shipping Labels,Office Supplies,Labels,12803.45,16401.14
+PRD-0026,Window Envelope,Office Supplies,Envelopes,14036.17,22428.49
+PRD-0027,Security Envelope,Office Supplies,Envelopes,12402.12,18746.1
+PRD-0028,Smartphone X1,Technology,Phones,11758.9,13646.56
+PRD-0029,Office Landline,Technology,Phones,12330.19,14501.42
+PRD-0030,Cordless Phone,Technology,Phones,13381.73,24017.2
+PRD-0031,Wireless Mouse,Technology,Accessories,4622.79,5948.18
+PRD-0032,USB Hub,Technology,Accessories,11550.84,15183.2
+PRD-0033,Laptop Stand,Technology,Accessories,13023.77,15847.94
+PRD-0034,Laser Printer,Technology,Machines,2151.54,3843.62
+PRD-0035,Label Printer,Technology,Machines,10205.43,17354.1
+PRD-0036,Scanner,Technology,Machines,5067.64,8056.1
+PRD-0037,Desktop Copier,Technology,Copiers,9035.35,13932.94
+PRD-0038,Multi-Function Copier,Technology,Copiers,10333.23,15747.67
